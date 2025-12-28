@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Music Player | Jerlin Roshna</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="music-player">
+
+    <h2>🎵 Music Player</h2>
+
+    <div class="cover"></div>
+
+    <h3>Now Playing</h3>
+    <p>CSS Playlist Demo</p>
+
+    <!-- Progress Bar -->
+    <div class="progress">
+        <span></span>
+    </div>
+
+    <!-- Controls (UI Only) -->
+    <div class="controls">
+        <button>⏮</button>
+        <button class="play">▶</button>
+        <button>⏭</button>
+    </div>
+
+    <!-- Playlist -->
+    <h4>Playlist</h4>
+
+    <input type="radio" name="song" id="s1" checked>
+    <input type="radio" name="song" id="s2">
+    <input type="radio" name="song" id="s3">
+    <input type="radio" name="song" id="s4">
+
+    <ul class="playlist">
+        <li><label for="s1">Believer – Imagine Dragons</label></li>
+        <li><label for="s2">Perfect – Ed Sheeran</label></li>
+        <li><label for="s3">Closer – Chainsmokers</label></li>
+        <li><label for="s4">Blinding Lights – Weeknd</label></li>
+    </ul>
+
+</div>
+
+</body>
+</html>
